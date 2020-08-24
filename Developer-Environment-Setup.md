@@ -4,6 +4,8 @@ Download and install the Java SE Development Kit
 
 https://www.oracle.com/java/technologies/javase-downloads.html
 
+Be sure to add the Java Install bin directory to your path, for example: C:\Program Files\Java\jdk-14.0.2\bin
+
 # Install Ecplise IDE
 
 Download and Install the Eclipse IDE for Java developers
