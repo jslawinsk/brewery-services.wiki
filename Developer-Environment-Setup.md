@@ -1,6 +1,6 @@
 # Install Java Development Kit
 
-Download and install the Java Development Kit
+Download and install the Java SE Development Kit
 
 https://www.oracle.com/java/technologies/javase-downloads.html
 
