@@ -29,4 +29,6 @@ The code from this repository will need to be copied locally to the development 
 
 # Verify Maven Build Process
 
+## Update application properties file
+
 # Local Build and Run
