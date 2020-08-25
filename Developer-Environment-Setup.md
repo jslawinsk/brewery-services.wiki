@@ -15,6 +15,10 @@ https://www.eclipse.org/downloads/packages/
 
 ## Verify Java Install
 
+From the menu select Windows/Preferences and verify the Java JDK is setup.
+
+![JDK Setup](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipseJava.png)
+
 ## Install Spring Plugin
 
 # Copy Brewery Services Code
