@@ -12,3 +12,13 @@ Download and Install the Eclipse IDE for Java developers
 
 https://www.eclipse.org/
 https://www.eclipse.org/downloads/packages/
+
+## Verify Java Install
+
+## Install Spring Plugin
+
+# Copy Brewery Services Code
+
+# Verify Maven Build Process
+
+# Local Build andRun
