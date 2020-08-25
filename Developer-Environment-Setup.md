@@ -21,4 +21,4 @@ https://www.eclipse.org/downloads/packages/
 
 # Verify Maven Build Process
 
-# Local Build andRun
+# Local Build and Run
