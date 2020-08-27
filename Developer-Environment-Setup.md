@@ -21,6 +21,8 @@ From the menu select Windows/Preferences and verify the Java JDK is setup.
 
 ## Install Spring Plugin
 
+![Spring Plugim](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipseSpring.png)
+
 # Copy Brewery Services Code
 
 The code from this repository is needed to be copied locally to the development machine. This could be either copy of the Zip file or cloned and downloaded with the Eclipse Git Plugin. An appropriate base folder should be used like C:\Projects\git. Once expanded the base folder will be created.
