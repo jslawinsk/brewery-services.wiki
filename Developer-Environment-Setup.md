@@ -30,6 +30,8 @@ The code from this repository is needed to be copied locally to the development 
 
 ![JDK Setup](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/GitGet.png)
 
+# Import Existing Maven Project
+
 # Verify Maven Build Process
 
 ## Update application properties file
