@@ -44,10 +44,10 @@ Open scr/main.resources/application.properties file.
 
 Add a comment in front of all PostgresSQL Settings
 
-![application.properties](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/application.properties2.png)
+![application.properties](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/application.properties3.png)
 
 Remove Comment from H2 Database settings
 
-![application.properties](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/application.properties3.png)
+![application.properties](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/application.properties2.png)
 
 # Local Build and Run
