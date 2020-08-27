@@ -20,6 +20,7 @@ From the menu select Windows/Preferences and verify the Java JDK is setup.
 ![JDK Setup](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipseJava.png)
 
 ## Install Spring Plugin
+From the Help Menu Select "Eclipse Marketplace"
 
 ![Spring Plugim](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipseSpring.png)
 
@@ -36,5 +37,15 @@ The code from this repository is needed to be copied locally to the development 
 The application. properties file determines application features. I needs to be updates to set the proper database settings. It has been developed to work with PostgreSQL and H2. H2 is a in memory database which is automatically included in the build process. the Maven pom.xml located in the root folder will automatically download dependencies during the build process. This make H2 a good candidate for a quick proof of concept.
 
 Open scr/main.resources/application.properties file.
+
+![application.properties](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/application.properties1.png)
+
+Add a comment in front of all PostgresSQL Settings
+
+![application.properties](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/application.properties1.png)
+
+Remove Comment from H2 Database settings
+
+![application.properties](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/application.properties1.png)
 
 # Local Build and Run
