@@ -41,6 +41,9 @@ Select Other / Java.
 From the File menu select Import
 
 ![Maven](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipseMaven.png)
+
+Navigate to the root directory of the project.
+
 ![Maven](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipseMaven1.png)
 ![Maven](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipseMaven2.png)
 ![Maven](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipseMaven3.png)
