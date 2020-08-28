@@ -34,9 +34,17 @@ The code from this repository is needed to be copied locally to the development 
 
 Switch to a Java Perspective
 
-![JDK Setup](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipsePerspective.png)
+![Perspective](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipsePerspective.png)
 
 Select Other / Java.
+
+From the File menu select Import
+
+![Maven](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipseMaven.png)
+![Maven](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipseMaven1.png)
+![Maven](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipseMaven2.png)
+![Maven](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipseMaven3.png)
+
 
 # Verify Maven Build Process
 
