@@ -32,6 +32,12 @@ The code from this repository is needed to be copied locally to the development 
 
 # Import Existing Maven Project
 
+Switch to a Java Perspective
+
+![JDK Setup](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipsePerspective.png)
+
+Select Other / Java.
+
 # Verify Maven Build Process
 
 ## Update application properties file
