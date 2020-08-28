@@ -45,9 +45,6 @@ From the File menu select Import
 Navigate to the root directory of the project, select the folder. Press next until Done.
 
 ![Maven](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipseMaven1.png)
-![Maven](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipseMaven2.png)
-![Maven](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipseMaven3.png)
-
 
 # Verify Maven Build Process
 
@@ -68,3 +65,6 @@ Remove Comment from H2 Database settings
 ![application.properties](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/application.properties2.png)
 
 # Local Build and Run
+
+![Maven](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipseMaven2.png)
+![Maven](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipseMaven3.png)
