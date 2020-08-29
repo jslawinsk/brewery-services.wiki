@@ -30,6 +30,12 @@ The code from this repository is needed to be copied locally to the development 
 
 ![JDK Setup](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/GitGet.png)
 
+One way to clone a repository directly into Eclipse is to switch to a Get Perspective, then paste the Git repository URL directly to the "Git Repositories" tab.
+
+![Perspective](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipsePerspective.png)
+![JDK Setup](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/Git1.png)
+![JDK Setup](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/Git2.png)
+
 # Import Existing Maven Project
 
 Switch to a Java Perspective
