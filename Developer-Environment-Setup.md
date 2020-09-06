@@ -56,7 +56,7 @@ Navigate to the root directory of the project, select the folder. Press next unt
 
 ## Update application properties file
 
-The application. properties file determines application features. I needs to be updates to set the proper database settings. It has been developed to work with PostgreSQL and H2. H2 is a in memory database which is automatically included in the build process. the Maven pom.xml located in the root folder will automatically download dependencies during the build process. This make H2 a good candidate for a quick proof of concept.
+The application. properties file determines application features. It needs to be updated to set the proper database settings. It has been developed to work with PostgreSQL and H2. H2 is a in memory database which is automatically included in the build process. the Maven pom.xml located in the root folder will automatically download dependencies during the build process. This makes H2 a good candidate for a quick proof of concept.
 
 Open scr/main.resources/application.properties file.
 
