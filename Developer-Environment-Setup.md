@@ -72,5 +72,18 @@ Remove Comment from H2 Database settings
 
 # Local Build and Run
 
+Switch to the Java Perspective, the shorcut button in the upper right may be used.
+
+![Perspective](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipsePerspective.png)
+
+Right click on the base base and select Run As / Maven Build
+
+![Maven](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipseMavenRun.png)
+
+For Goals enter "Clean Install"
+
 ![Maven](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipseMaven2.png)
+
+If everything is setup correctly a Build Success message should be displayed. 
+
 ![Maven](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipseMaven3.png)
