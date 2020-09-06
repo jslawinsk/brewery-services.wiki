@@ -74,7 +74,7 @@ Remove Comment from H2 Database settings
 
 Switch to the Java Perspective, the shorcut button in the upper right may be used.
 
-![Perspective](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipsePerspective.png)
+![Perspective](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipsePerspective2.png)
 
 Right click on the base base and select Run As / Maven Build
 
