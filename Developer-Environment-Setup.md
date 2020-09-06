@@ -70,7 +70,7 @@ Remove Comment from H2 Database settings
 
 ![application.properties](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/application.properties2.png)
 
-# Local Build and Run
+# Local Build
 
 Switch to the Java Perspective, the shorcut button in the upper right may be used.
 
@@ -87,3 +87,5 @@ For Goals enter "Clean Install"
 If everything is setup correctly a Build Success message should be displayed. 
 
 ![Maven](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipseMaven3.png)
+
+# Run Application
