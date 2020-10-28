@@ -5,9 +5,9 @@ The Brewery Services application is a Java Spring Boot Application. In the below
 
 Environments include the following:
 
-*Local Server or PC, Mac OS, Linux or Windows
-*Raspberry PI, Any OS which supports Java
-*Cloud Instance, For this option a local instance may be used to curate and relay data. Data may also be entered in the cloud deployment manually.
+* Local Server or PC, Mac OS, Linux or Windows
+* Raspberry PI, Any OS which supports Java
+* Cloud Instance, For this option a local instance may be used to curate and relay data. Data may also be entered in the cloud deployment manually.
 
 ## Brewery Services DB 
 
