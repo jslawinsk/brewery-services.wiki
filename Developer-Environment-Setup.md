@@ -94,8 +94,11 @@ Right-click on the application root and select Run As / Springboot App
 
 ![Sprig Run](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipseSpringRun.png)
 
-![Sprig Run](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipseSpringRun2.png)
+You should see the application startup
+
+![Sprig Run](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipseSpringRun4.png)
+
+After the first timethe shortcuts at the topof the page may be used to restart the application.
 
 ![Sprig Run](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipseSpringRun3.png)
 
-![Sprig Run](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipseSpringRun4.png)
