@@ -66,7 +66,7 @@ Add a comment in front of all PostgresSQL Settings
 
 ![application.properties](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/application.properties3.png)
 
-Notice line 39, this property indicates how to initialize the database. It should be set to **Create **the first time the application is run. **Update **or **Verify **should be used once database customizations are completed.
+Notice line 39, this property indicates how to initialize the database. It should be set to **Create** the first time the application is run. **Update** or **Verify** should be used once database customizations are completed.
 
 Remove Comment from H2 Database settings
 
