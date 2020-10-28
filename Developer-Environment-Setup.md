@@ -89,3 +89,8 @@ If everything is setup correctly a Build Success message should be displayed.
 ![Maven](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipseMaven3.png)
 
 # Run Application
+
+Right-click on the application root and select Run As / Springboot App
+
+![Sprig Run](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipseSpringRun.png)
+
