@@ -13,5 +13,3 @@ Environments include the following:
 
 ![Database Design](https://github.com/jslawinsk/brewery-services/blob/master/documentation/BreweryDB.png)
 
-
-<img src="![Database Design](https://github.com/jslawinsk/brewery-services/blob/master/documentation/BreweryDB.png)" width="850">
