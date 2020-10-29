@@ -72,6 +72,10 @@ Remove Comment from H2 Database settings
 
 ![application.properties](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/application.properties2.png)
 
+To create initial set of test data set the following property to true.
+
+* testdata.create=true
+
 # Local Build
 
 Switch to the Java Perspective, the shorcut button in the upper right may be used.
@@ -104,3 +108,12 @@ After the first time the shortcuts at the top toolbar may be used to restart the
 
 ![Sprig Run](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/EclipseSpringRun3.png)
 
+## Open Application In Browser
+
+![App Run](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/BrewAppLogin.png)
+![App Run](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/BrewAppDashboard.png)
+
+## Open H2 DB Console
+
+![H2Run](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/H2-Login.png)
+![H2Run](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/H2-SQL.png)
