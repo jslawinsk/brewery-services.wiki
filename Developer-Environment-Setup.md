@@ -110,10 +110,26 @@ After the first time the shortcuts at the top toolbar may be used to restart the
 
 ## Open Application In Browser
 
+Enter the following URL in a browser: http://localhost:8080/
+
 ![App Run](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/BrewAppLogin.png)
+
+With the following property set to true initial test data is created on startup. 
+
+testdata.create=true
+
+Enter user id "ADMIN" and password "admin"
+
 ![App Run](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/BrewAppDashboard.png)
 
 ## Open H2 DB Console
 
+Enter the following URL in a browser: http://localhost:8080/
+
+Enter the connection JDBC URL as specified in Application.properties, jdbc:h2:file:~/brewery. The test the connection and connect.
+
 ![H2Run](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/H2-Login.png)
+
+Expand the BREWERY Schema to review database and data
+
 ![H2Run](https://github.com/jslawinsk/brewery-services/blob/master/documentation/devsetup/H2-SQL.png)
