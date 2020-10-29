@@ -124,7 +124,7 @@ Enter user id "ADMIN" and password "admin"
 
 ## Open H2 DB Console
 
-Enter the following URL in a browser: http://localhost:8080/
+Enter the following URL in a browser: http://localhost:8080/h2
 
 Enter the connection JDBC URL as specified in Application.properties, jdbc:h2:file:~/brewery. The test the connection and connect.
 
