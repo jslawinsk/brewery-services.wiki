@@ -1,1 +1,0 @@
-These instructions details how to deploy to the Heroku cloud using the H2 database and a Github repository.
