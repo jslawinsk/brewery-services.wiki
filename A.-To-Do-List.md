@@ -1,6 +1,3 @@
-# In Progress
-
-* Add WiFi Sensor interface
 
 # To Do:
 * User id and password maintenance, forgot password, new user setup flows, email validation.
@@ -26,6 +23,8 @@
 * Improve UI
 * Feature to delete duplicate measurement data, data with the same value as the previous entry.
 * When deleting a Batch all associated measurement data is also deleted.
+* WiFi Sensor interface
+
 
 
 
