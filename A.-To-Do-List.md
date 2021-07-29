@@ -1,7 +1,8 @@
+# In Progress
+* Password encryption at rest.
 
 # To Do:
 * User id and password maintenance, forgot password, new user setup flows, email validation.
-* Password encryption at rest, option view decrypted password.
 * Ability to synchronize update and delete of data to another instance running in the cloud. 
 * AI Module to predict future measurement data
 * Angular Modules to present Bluetooth process
