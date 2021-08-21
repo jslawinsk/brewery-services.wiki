@@ -1,5 +1,3 @@
-# Under Construction
-
 ## August 21st 2021
 
 User password encryption/hashing implemented. Old passwords will no longer work. This is a standard security recommendation for any project. Use the following procedure to create/migrate passwords.
