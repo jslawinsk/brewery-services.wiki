@@ -17,3 +17,9 @@ Login as ADMIN and create or update user passwords. Set the following applicatio
 testdata.createAdmin=false
 
 This procedure may be used to rescue an Admin user at any time.
+
+### Provide Application Password for Data Synchronizing to another instance
+
+The application can no longer read the password from the database to synchronize data. Set the following application property to synchronize application data to another instance.
+
+dataSynch.apiPassword=password
