@@ -1,8 +1,7 @@
 # In Progress
-* Password encryption at rest.
+* User id and password maintenance, forgot password, new user setup flows, email validation.
 
 # To Do:
-* User id and password maintenance, forgot password, new user setup flows, email validation.
 * Ability to synchronize update and delete of data to another instance running in the cloud. 
 * AI Module to predict future measurement data
 * Angular Modules to present Bluetooth process
@@ -25,6 +24,8 @@
 * Feature to delete duplicate measurement data, data with the same value as the previous entry.
 * When deleting a Batch all associated measurement data is also deleted.
 * WiFi Sensor interface
+* Password encryption at rest.
+
 
 
 
