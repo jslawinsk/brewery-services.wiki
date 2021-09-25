@@ -1,4 +1,28 @@
-## August 21st 2021
+## September 25th 2021 - New User Email Validation
+
+This version adds email and validated field to the user table. A new verification token table is also created. Be sure to have the following set in application.properties to automatically update the database schema.
+
+spring.jpa.hibernate.ddl-auto=update
+
+### eMail Settings
+
+The following have been added to application.properties file to configure an email account for the application.
+
+#
+#
+#
+spring.mail.host=smtp.gmail.com
+spring.mail.port=587
+spring.mail.properties.mail.smtp.auth=true
+spring.mail.properties.mail.smtp.starttls.enable=true
+#	Local Settings
+spring.mail.username=mailid@gmail.com
+spring.mail.password=mailpassword
+#	Heroku Settings
+#spring.mail.username=${EMAIL_USERNAME}
+#spring.mail.password=${EMAIL_PASSWORD}
+
+## August 21st 2021 - Password Encryption
 
 User password encryption/hashing implemented. Old passwords will no longer work. This is a standard security recommendation for any project. Use the following procedure to create/migrate passwords.
 
