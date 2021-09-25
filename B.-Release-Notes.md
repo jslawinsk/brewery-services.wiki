@@ -6,18 +6,18 @@ spring.jpa.hibernate.ddl-auto=update
 
 ### eMail Settings
 
-The following have been added to application.properties file to configure an email account for the application. Be sure to enable "Less Secure App Access" on your mail account. When deploying to Heroku variable may be useed to confugure credential.
+The following have been added to application.properties file to configure an email account for the application. Be sure to enable "Less Secure App Access" on your mail account. When deploying to Heroku variable may be useed to confugure credentials.
 
-spring.mail.host=smtp.gmail.com
-spring.mail.port=587
-spring.mail.properties.mail.smtp.auth=true
-spring.mail.properties.mail.smtp.starttls.enable=true
-#	Local Settings
-spring.mail.username=mailid@gmail.com
-spring.mail.password=mailpassword
-#	Heroku Settings
-#spring.mail.username=${EMAIL_USERNAME}
-#spring.mail.password=${EMAIL_PASSWORD}
+* spring.mail.host=smtp.gmail.com
+* spring.mail.port=587
+* spring.mail.properties.mail.smtp.auth=true
+* spring.mail.properties.mail.smtp.starttls.enable=true
+* #	Local Settings
+* spring.mail.username=mailid@gmail.com
+* spring.mail.password=mailpassword
+* #	Heroku Settings
+* #spring.mail.username=${EMAIL_USERNAME}
+* #spring.mail.password=${EMAIL_PASSWORD}
 
 ## August 21st 2021 - Password Encryption
 
