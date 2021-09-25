@@ -12,7 +12,7 @@ The following have been added to application.properties file to configure an ema
 * spring.mail.port=587
 * spring.mail.properties.mail.smtp.auth=true
 * spring.mail.properties.mail.smtp.starttls.enable=true
-* #	Local Settings
+* '#	Local Settings'
 * spring.mail.username=mailid@gmail.com
 * spring.mail.password=mailpassword
 * #	Heroku Settings
