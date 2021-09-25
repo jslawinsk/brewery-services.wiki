@@ -15,7 +15,7 @@ The following have been added to application.properties file to configure an ema
 * '#	Local Settings'
 * spring.mail.username=mailid@gmail.com
 * spring.mail.password=mailpassword
-* #	Heroku Settings
+* '#	Heroku Settings'
 * #spring.mail.username=${EMAIL_USERNAME}
 * #spring.mail.password=${EMAIL_PASSWORD}
 
