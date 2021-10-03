@@ -1,3 +1,9 @@
+## October 3rd 2021 - User forgot password implemented
+
+This version a new reset token table is created. Be sure to have the following set in application.properties to automatically create the new database table.
+
+spring.jpa.hibernate.ddl-auto=update
+
 ## September 25th 2021 - New User Email Validation
 
 This version adds email and validated field to the user table. A new verification token table is also created. Be sure to have the following set in application.properties to automatically update the database schema.
