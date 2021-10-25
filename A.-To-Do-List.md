@@ -1,5 +1,3 @@
-# In Progress
-* User id and password maintenance, forgot password, new user setup flows, email validation.
 
 # To Do:
 * Ability to synchronize update and delete of data to another instance running in the cloud. 
@@ -25,11 +23,4 @@
 * When deleting a Batch all associated measurement data is also deleted.
 * WiFi Sensor interface
 * Password encryption at rest.
-
-
-
-
-
-
-
-
+* User id and password maintenance, forgot password, new user setup flows, email validation.
