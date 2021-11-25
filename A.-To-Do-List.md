@@ -1,6 +1,7 @@
+#In Progress
+* Ability to synchronize update and delete of data to another instance running in the cloud. Account for source and target databases are not necessarily of the same type i.e., H2 -> PostgreSQL. Primary key may also differ.
 
 # To Do:
-* Ability to synchronize update and delete of data to another instance running in the cloud. 
 * AI Module to predict future measurement data
 * Angular Modules to present Bluetooth process
 
