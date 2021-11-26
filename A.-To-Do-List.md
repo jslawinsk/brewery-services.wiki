@@ -1,5 +1,5 @@
 #In Progress
-* Ability to synchronize update and delete of data to another instance running in the cloud. Account for source and target databases are not necessarily of the same type i.e., H2 -> PostgreSQL. Primary key may also differ.
+* Ability to synchronize update and delete of data to another instance running in the cloud. Account for source and target databases are not necessarily of the same type i.e., H2 -> PostgreSQL. Primary key may also differ. Multiple hosts may also deliver data to a single instance.
 
 # To Do:
 * AI Module to predict future measurement data
