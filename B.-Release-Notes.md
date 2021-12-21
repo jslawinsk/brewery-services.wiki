@@ -1,4 +1,4 @@
-## December 21st 2021 - Database Synchronization work in progress
+## December 21st 2021 - Database Synchronization Update, Delete work in progress
 
 Remote Synchronization Update and Delete implemented for Process and Measuretype tables. Synch Token field added to other tables. Delete UI
 improvements. Be sure to have the following set in application.properties to automatically update database tables. Field dbSynchToken will be added.
