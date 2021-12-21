@@ -1,3 +1,10 @@
+## December 21st 2021 - Database Synchronization work in progress
+
+Remote Synchronization Update and Delete implemented for Process and Measuretype tables. Synch Token field added to other tables. Delete UI
+improvements. Be sure to have the following set in application.properties to automatically update database tables. Field dbSynchToken will be added.
+
+spring.jpa.hibernate.ddl-auto=update
+
 ## October 3rd 2021 - User forgot password implemented
 
 This version a new reset token table is created. Be sure to have the following set in application.properties to automatically create the new database table.
