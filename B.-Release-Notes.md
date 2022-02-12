@@ -1,3 +1,7 @@
+## February 12th 2022 - Database Synchronization Update, Delete completed
+
+Refer to data synchronization section of the Wiki for details.
+
 ## December 21st 2021 - Database Synchronization Update, Delete work in progress
 
 Remote Synchronization Update and Delete implemented for Process and Measuretype tables. Synch Token field added to other tables. Delete UI
