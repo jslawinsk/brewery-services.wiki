@@ -1,6 +1,7 @@
+# In Progress
+* Feature to pull configuration data from a remote host. Synchronize configuration tables: Measures Types, Process, Styles from remote host.
 
 # To Do:
-* Feature to pull configuration data from a remote host
 * AI Module to predict future measurement data
 * Angular Modules to present Bluetooth process
 
