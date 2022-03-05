@@ -1,6 +1,3 @@
-# In Progress
-* Feature to pull configuration data from a remote host. Synchronize configuration tables: Measures Types, Process, Styles from remote host.
-
 # To Do:
 * AI Module to predict future measurement data
 * Angular Modules to present Bluetooth process
@@ -26,3 +23,4 @@
 * Password encryption at rest.
 * User id and password maintenance, forgot password, new user setup flows, email validation.
 * Ability to synchronize update and delete of data to another instance running in the cloud or remote host. Account for source and target databases are not necessarily of the same type i.e., H2 -> PostgreSQL. Primary key may also differ. Multiple hosts may also deliver data to a single instance.
+* Feature to pull configuration data from a remote host. Synchronize configuration tables: Measures Types, Process, Styles from remote host.
