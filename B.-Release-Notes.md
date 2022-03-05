@@ -1,3 +1,7 @@
+## March 5th 2022 - Pull of configuration data completed.
+
+Refer to data synchronization section of the Wiki for details.
+
 ## February 12th 2022 - Database Synchronization Update, Delete completed
 
 Refer to data synchronization section of the Wiki for details.
