@@ -1,3 +1,9 @@
+## March 20th 2022 - Bluetooth Timeout Property Added
+
+The following property has been added to support unit testing.
+
+blueTooth.timeout=0
+
 ## March 5th 2022 - Pull of configuration data completed.
 
 Synchronization of configuration tables: Measures Types, Process, Styles from remote host implemented. Refer to data synchronization section of the Wiki for details.
